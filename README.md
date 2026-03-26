@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Azizul Riad
+### Aspirant AI Data Analyst 📊
 
-<!--
-**Riad-azizul86/Riad-azizul86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> "Turning data into stories that drive decisions."
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 My 90-Day Journey
+I am currently on a mission to transition from zero to a professional Data Analyst. This profile tracks my progress.
+
+- 🔭 **Current Focus:** Learning SQL & GitHub basics.
+- 🌱 **Learning Path:** Excel -> SQL -> Power BI -> Python.
+- 🎯 **Goal:** Complete 3 end-to-end data projects by Day 90.
+
+## 🛠 Skills I'm Building
+- **Data Tools:** Excel (Pivot Tables, VLOOKUP)
+- **Databases:** SQL (Basics)
+- **Version Control:** Git & GitHub
+
+---
+
+## 📫 Connect with me:
+[LinkedIn](https://www.linkedin.com/in/azizul-textile-data/)
+[Email](azizulriad5@gmail.com)
